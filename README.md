@@ -32,14 +32,14 @@ Copy and paste any of these into Copilot Chat:
 
 Use the generated VSIX file from this folder:
 
-- `vscode-copilot-audit-0.1.0.vsix`
+- `vscode-copilot-audit-0.1.1.vsix`
 
 ### Option A: Install from VS Code UI
 
 1. Open Extensions view.
 2. Select the `...` menu.
 3. Choose `Install from VSIX...`.
-4. Pick `vscode-copilot-audit-0.1.0.vsix`.
+4. Pick `vscode-copilot-audit-0.1.1.vsix`.
 5. Reload the window.
 
 ### Option B: Install from terminal
@@ -47,7 +47,7 @@ Use the generated VSIX file from this folder:
 Run this command in each target environment:
 
 ```bash
-code --install-extension /absolute/path/to/vscode-copilot-audit-0.1.0.vsix --force
+code --install-extension /absolute/path/to/vscode-copilot-audit-0.1.1.vsix --force
 ```
 
 ### Home/Work/Devcontainer checklist

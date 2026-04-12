@@ -3,7 +3,7 @@
   "publisher": "localdev",
   "displayName": "Context Audit for Copilot",
   "description": "Audits GitHub Copilot context and custom instructions for token hygiene.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
